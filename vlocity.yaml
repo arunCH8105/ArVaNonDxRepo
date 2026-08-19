@@ -1,6 +1,7 @@
 projectPath: ./autorabit_alldefault_vlocity_build
 manifest:
 - DataRaptor/ExtractFrameContractForActivation
+- OfferMigrationPlan/testoffer
 maxDepth: -1
 autoUpdateSettings: true
 separateMatrixVersions: true
