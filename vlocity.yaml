@@ -1,0 +1,8 @@
+projectPath: ./autorabit_alldefault_vlocity_build
+manifest:
+- DataRaptor/ExtractFrameContractForActivation
+maxDepth: -1
+autoUpdateSettings: true
+separateMatrixVersions: true
+separateCalculationProcedureVersions: false
+CompileOnBuild: true
