@@ -1,0 +1,17 @@
+{
+    "CurrencyIsoCode": "USD",
+    "DecisionMatrixType": "DecisionTable",
+    "Description": "Price Book Entry Adjustment Decision Table for Commerce Pricing V1",
+    "GroupKey": "",
+    "IsLocked": false,
+    "MayEdit": true,
+    "Name": "Pricebook Entry Adjustment Commerce V1",
+    "Namespace": "",
+    "SubGroupKey": "",
+    "Type": "",
+    "UniqueName": "Pricebook Entry Adjustment Commerce V1",
+    "UsageType": "DefaultPricing",
+    "VlocityDataPackType": "SObject",
+    "VlocityRecordSObjectType": "CalculationMatrix",
+    "VlocityRecordSourceKey": "CalculationMatrix/Pricebook Entry Adjustment Commerce V1"
+}

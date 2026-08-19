@@ -1,0 +1,17 @@
+{
+    "CurrencyIsoCode": "USD",
+    "DecisionMatrixType": "DecisionTable",
+    "Description": "Price Book Entry For Unit Price V1",
+    "GroupKey": "",
+    "IsLocked": false,
+    "MayEdit": true,
+    "Name": "Price Book Entry For Unit Price Commerce V1",
+    "Namespace": "",
+    "SubGroupKey": "",
+    "Type": "",
+    "UniqueName": "Price Book Entry For Unit Price Commerce V1",
+    "UsageType": "DefaultPricing",
+    "VlocityDataPackType": "SObject",
+    "VlocityRecordSObjectType": "CalculationMatrix",
+    "VlocityRecordSourceKey": "CalculationMatrix/Price Book Entry For Unit Price Commerce V1"
+}

@@ -1,0 +1,104 @@
+[
+    {
+        "%vlocity_namespace%__FloorPrice__c": "",
+        "%vlocity_namespace%__OverageCharge__c": "",
+        "%vlocity_namespace%__OverageUOM__c": "",
+        "%vlocity_namespace%__RecurringPrice__c": "",
+        "%vlocity_namespace%__RecurringUOM__c": "",
+        "ActivePriceAdjustmentQuantity": 0,
+        "CurrencyIsoCode": "USD",
+        "External_ID__c": "SCOM.B2B.005",
+        "IsActive": true,
+        "IsArchived": false,
+        "IsDerived": false,
+        "LowestUnitPrice": "",
+        "Name": "Remote Monitoring Subscription",
+        "Pricebook2.Name": "Cirrus Price Book",
+        "Pricebook2Id": {
+            "Name": "Cirrus Price Book",
+            "VlocityDataPackType": "VlocityLookupMatchingKeyObject",
+            "VlocityLookupRecordSourceKey": "Pricebook2/Cirrus Price Book",
+            "VlocityRecordSObjectType": "Pricebook2"
+        },
+        "Product2Id": {
+            "%vlocity_namespace%__GlobalKey__c": null,
+            "VlocityDataPackType": "VlocityMatchingKeyObject",
+            "VlocityMatchingRecordSourceKey": "Product2/Generated-646191278",
+            "VlocityRecordSObjectType": "Product2"
+        },
+        "ProductCode": "R-100",
+        "UnitPrice": 800,
+        "UseStandardPrice": false,
+        "VlocityDataPackType": "SObject",
+        "VlocityRecordSObjectType": "PricebookEntry",
+        "VlocityRecordSourceKey": "PricebookEntry/USD/Pricebook2/Cirrus Price Book/Product2/Generated-646191278"
+    },
+    {
+        "%vlocity_namespace%__FloorPrice__c": "",
+        "%vlocity_namespace%__OverageCharge__c": "",
+        "%vlocity_namespace%__OverageUOM__c": "",
+        "%vlocity_namespace%__RecurringPrice__c": "",
+        "%vlocity_namespace%__RecurringUOM__c": "",
+        "ActivePriceAdjustmentQuantity": 0,
+        "CurrencyIsoCode": "USD",
+        "External_ID__c": "SCOM.B2B.093",
+        "IsActive": true,
+        "IsArchived": false,
+        "IsDerived": false,
+        "LowestUnitPrice": "",
+        "Name": "Remote Monitoring Subscription",
+        "Pricebook2.Name": "Cirrus Silver Price Book",
+        "Pricebook2Id": {
+            "Name": "Cirrus Silver Price Book",
+            "VlocityDataPackType": "VlocityLookupMatchingKeyObject",
+            "VlocityLookupRecordSourceKey": "Pricebook2/Cirrus Silver Price Book",
+            "VlocityRecordSObjectType": "Pricebook2"
+        },
+        "Product2Id": {
+            "%vlocity_namespace%__GlobalKey__c": null,
+            "VlocityDataPackType": "VlocityMatchingKeyObject",
+            "VlocityMatchingRecordSourceKey": "Product2/Generated-646191278",
+            "VlocityRecordSObjectType": "Product2"
+        },
+        "ProductCode": "R-100",
+        "UnitPrice": 600,
+        "UseStandardPrice": false,
+        "VlocityDataPackType": "SObject",
+        "VlocityRecordSObjectType": "PricebookEntry",
+        "VlocityRecordSourceKey": "PricebookEntry/USD/Pricebook2/Cirrus Silver Price Book/Product2/Generated-646191278"
+    },
+    {
+        "%vlocity_namespace%__FloorPrice__c": "",
+        "%vlocity_namespace%__OverageCharge__c": "",
+        "%vlocity_namespace%__OverageUOM__c": "",
+        "%vlocity_namespace%__RecurringPrice__c": "",
+        "%vlocity_namespace%__RecurringUOM__c": "",
+        "ActivePriceAdjustmentQuantity": 0,
+        "CurrencyIsoCode": "USD",
+        "External_ID__c": "PricebookEntry.026",
+        "IsActive": true,
+        "IsArchived": false,
+        "IsDerived": false,
+        "LowestUnitPrice": "",
+        "Name": "Remote Monitoring Subscription",
+        "Pricebook2.Name": "Global Price Book*",
+        "Pricebook2Id": {
+            "Name": "Global Price Book*",
+            "VlocityDataPackType": "VlocityLookupMatchingKeyObject",
+            "VlocityLookupRecordSourceKey": "Pricebook2/Global Price Book*",
+            "VlocityRecordSObjectType": "Pricebook2"
+        },
+        "Product2Id": {
+            "%vlocity_namespace%__GlobalKey__c": null,
+            "VlocityDataPackType": "VlocityMatchingKeyObject",
+            "VlocityMatchingRecordSourceKey": "Product2/Generated-646191278",
+            "VlocityRecordSObjectType": "Product2"
+        },
+        "ProductCode": "R-100",
+        "UnitPrice": 800,
+        "UseStandardPrice": true,
+        "VlocityDataPackType": "SObject",
+        "VlocityRecordSObjectType": "PricebookEntry",
+        "VlocityRecordSourceKey": "PricebookEntry/USD/Pricebook2/Global Price Book*/Product2/Generated-646191278"
+    }
+]

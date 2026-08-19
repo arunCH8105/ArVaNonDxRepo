@@ -1,0 +1,70 @@
+[
+    {
+        "%vlocity_namespace%__FloorPrice__c": "",
+        "%vlocity_namespace%__OverageCharge__c": "",
+        "%vlocity_namespace%__OverageUOM__c": "",
+        "%vlocity_namespace%__RecurringPrice__c": "",
+        "%vlocity_namespace%__RecurringUOM__c": "",
+        "ActivePriceAdjustmentQuantity": 0,
+        "CurrencyIsoCode": "USD",
+        "External_ID__c": "SCOM.B2B.020",
+        "IsActive": true,
+        "IsArchived": false,
+        "IsDerived": false,
+        "LowestUnitPrice": "",
+        "Name": "Hydraulic Unit",
+        "Pricebook2.Name": "Cirrus Price Book",
+        "Pricebook2Id": {
+            "Name": "Cirrus Price Book",
+            "VlocityDataPackType": "VlocityLookupMatchingKeyObject",
+            "VlocityLookupRecordSourceKey": "Pricebook2/Cirrus Price Book",
+            "VlocityRecordSObjectType": "Pricebook2"
+        },
+        "Product2Id": {
+            "%vlocity_namespace%__GlobalKey__c": null,
+            "VlocityDataPackType": "VlocityMatchingKeyObject",
+            "VlocityMatchingRecordSourceKey": "Product2/Generated-1904339750",
+            "VlocityRecordSObjectType": "Product2"
+        },
+        "ProductCode": "WT-HYD-UNIT",
+        "UnitPrice": 449.99,
+        "UseStandardPrice": false,
+        "VlocityDataPackType": "SObject",
+        "VlocityRecordSObjectType": "PricebookEntry",
+        "VlocityRecordSourceKey": "PricebookEntry/USD/Pricebook2/Cirrus Price Book/Product2/Generated-1904339750"
+    },
+    {
+        "%vlocity_namespace%__FloorPrice__c": "",
+        "%vlocity_namespace%__OverageCharge__c": "",
+        "%vlocity_namespace%__OverageUOM__c": "",
+        "%vlocity_namespace%__RecurringPrice__c": "",
+        "%vlocity_namespace%__RecurringUOM__c": "",
+        "ActivePriceAdjustmentQuantity": 0,
+        "CurrencyIsoCode": "USD",
+        "External_ID__c": "SCOM.B2B.097",
+        "IsActive": true,
+        "IsArchived": false,
+        "IsDerived": false,
+        "LowestUnitPrice": "",
+        "Name": "Hydraulic Unit",
+        "Pricebook2.Name": "Cirrus Silver Price Book",
+        "Pricebook2Id": {
+            "Name": "Cirrus Silver Price Book",
+            "VlocityDataPackType": "VlocityLookupMatchingKeyObject",
+            "VlocityLookupRecordSourceKey": "Pricebook2/Cirrus Silver Price Book",
+            "VlocityRecordSObjectType": "Pricebook2"
+        },
+        "Product2Id": {
+            "%vlocity_namespace%__GlobalKey__c": null,
+            "VlocityDataPackType": "VlocityMatchingKeyObject",
+            "VlocityMatchingRecordSourceKey": "Product2/Generated-1904339750",
+            "VlocityRecordSObjectType": "Product2"
+        },
+        "ProductCode": "WT-HYD-UNIT",
+        "UnitPrice": 449.99,
+        "UseStandardPrice": false,
+        "VlocityDataPackType": "SObject",
+        "VlocityRecordSObjectType": "PricebookEntry",
+        "VlocityRecordSourceKey": "PricebookEntry/USD/Pricebook2/Cirrus Silver Price Book/Product2/Generated-1904339750"
+    }
+]

@@ -1,0 +1,17 @@
+{
+    "CurrencyIsoCode": "USD",
+    "DecisionMatrixType": "DecisionTable",
+    "Description": "Range Based Adjustments Decision Table for Commerce Pricing V1",
+    "GroupKey": "",
+    "IsLocked": false,
+    "MayEdit": true,
+    "Name": "Range Based Adjustments Commerce V1",
+    "Namespace": "",
+    "SubGroupKey": "",
+    "Type": "",
+    "UniqueName": "Range Based Adjustments Commerce V1",
+    "UsageType": "DefaultPricing",
+    "VlocityDataPackType": "SObject",
+    "VlocityRecordSObjectType": "CalculationMatrix",
+    "VlocityRecordSourceKey": "CalculationMatrix/Range Based Adjustments Commerce V1"
+}

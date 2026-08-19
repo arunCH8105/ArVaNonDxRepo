@@ -1,0 +1,70 @@
+[
+    {
+        "%vlocity_namespace%__FloorPrice__c": "",
+        "%vlocity_namespace%__OverageCharge__c": "",
+        "%vlocity_namespace%__OverageUOM__c": "",
+        "%vlocity_namespace%__RecurringPrice__c": "",
+        "%vlocity_namespace%__RecurringUOM__c": "",
+        "ActivePriceAdjustmentQuantity": 0,
+        "CurrencyIsoCode": "USD",
+        "External_ID__c": "SDO__PricebookEntry.200",
+        "IsActive": true,
+        "IsArchived": false,
+        "IsDerived": false,
+        "LowestUnitPrice": "",
+        "Name": "Service Subscription",
+        "Pricebook2.Name": "Cirrus Price Book",
+        "Pricebook2Id": {
+            "Name": "Cirrus Price Book",
+            "VlocityDataPackType": "VlocityLookupMatchingKeyObject",
+            "VlocityLookupRecordSourceKey": "Pricebook2/Cirrus Price Book",
+            "VlocityRecordSObjectType": "Pricebook2"
+        },
+        "Product2Id": {
+            "%vlocity_namespace%__GlobalKey__c": null,
+            "VlocityDataPackType": "VlocityMatchingKeyObject",
+            "VlocityMatchingRecordSourceKey": "Product2/Generated-221493125",
+            "VlocityRecordSObjectType": "Product2"
+        },
+        "ProductCode": "SERV-ADC-000",
+        "UnitPrice": 1300,
+        "UseStandardPrice": true,
+        "VlocityDataPackType": "SObject",
+        "VlocityRecordSObjectType": "PricebookEntry",
+        "VlocityRecordSourceKey": "PricebookEntry/USD/Pricebook2/Cirrus Price Book/Product2/Generated-221493125"
+    },
+    {
+        "%vlocity_namespace%__FloorPrice__c": "",
+        "%vlocity_namespace%__OverageCharge__c": "",
+        "%vlocity_namespace%__OverageUOM__c": "",
+        "%vlocity_namespace%__RecurringPrice__c": "",
+        "%vlocity_namespace%__RecurringUOM__c": "",
+        "ActivePriceAdjustmentQuantity": 0,
+        "CurrencyIsoCode": "USD",
+        "External_ID__c": "SDO__PricebookEntry.206",
+        "IsActive": true,
+        "IsArchived": false,
+        "IsDerived": false,
+        "LowestUnitPrice": "",
+        "Name": "Service Subscription",
+        "Pricebook2.Name": "Cirrus Silver Price Book",
+        "Pricebook2Id": {
+            "Name": "Cirrus Silver Price Book",
+            "VlocityDataPackType": "VlocityLookupMatchingKeyObject",
+            "VlocityLookupRecordSourceKey": "Pricebook2/Cirrus Silver Price Book",
+            "VlocityRecordSObjectType": "Pricebook2"
+        },
+        "Product2Id": {
+            "%vlocity_namespace%__GlobalKey__c": null,
+            "VlocityDataPackType": "VlocityMatchingKeyObject",
+            "VlocityMatchingRecordSourceKey": "Product2/Generated-221493125",
+            "VlocityRecordSObjectType": "Product2"
+        },
+        "ProductCode": "SERV-ADC-000",
+        "UnitPrice": 1300,
+        "UseStandardPrice": true,
+        "VlocityDataPackType": "SObject",
+        "VlocityRecordSObjectType": "PricebookEntry",
+        "VlocityRecordSourceKey": "PricebookEntry/USD/Pricebook2/Cirrus Silver Price Book/Product2/Generated-221493125"
+    }
+]

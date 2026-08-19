@@ -1,0 +1,13 @@
+{
+    "%vlocity_namespace%__BaseStringHash__c": "",
+    "%vlocity_namespace%__BaseString__c": "",
+    "%vlocity_namespace%__Domain__c": "",
+    "%vlocity_namespace%__GlobalKey__c": "6cb0b6fc-da1e-4417-9160-a1ee171d1f54",
+    "CurrencyIsoCode": "USD",
+    "IsLocked": false,
+    "MayEdit": true,
+    "Name": "Test String - ARM DataPack",
+    "VlocityDataPackType": "SObject",
+    "VlocityRecordSObjectType": "%vlocity_namespace%__String__c",
+    "VlocityRecordSourceKey": "%vlocity_namespace%__String__c/Test String - ARM DataPack"
+}
